@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Híres emberek</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f0f0f0;
+        }
+
+        header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+        }
+
+        .card h2 {
+            margin-top: 0;
+        }
+
+        .info {
+            font-size: 14px;
+            color: #444;
+            margin: 5px 0;
+        }
+
+        .description {
+            margin-top: 10px;
+            color: #555;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #222;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Híres emberek</h1>
+    <p>Részletes információk híres személyekről</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <img src=''https://en.wikipedia.org/wiki/Albert_Einstein''
+        <div class="card-content">
+            <h2>Albert Einstein</h2>
+            <p class="info"><strong>Született:</strong> 1879</p>
+            <p class="info"><strong>Foglalkozás:</strong> fizikus</p>
+            <p class="info"><strong>Híres:</strong> relativitáselmélet</p>
+            <p class="description">
+                Albert Einstein német származású elméleti fizikus volt, aki megváltoztatta a tudomány világát.
+                Az E=mc² képlet az egyik legismertebb a világon.
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://www.forbes.com/profile/oprah-winfrey/">
+        <div class="card-content">
+            <h2>Oprah Winfrey</h2>
+            <p class="info"><strong>Született:</strong> 1954</p>
+            <p class="info"><strong>Foglalkozás:</strong> műsorvezető</p>
+            <p class="info"><strong>Híres:</strong> talk show</p>
+            <p class="description">
+                Oprah Winfrey az egyik legismertebb televíziós személyiség a világon.
+                Inspiráló történetével és műsoraival milliókat motivált.
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://nmspacemuseum.org/inductee/elon-musk/">
+        <div class="card-content">
+            <h2>Elon Musk</h2>
+            <p class="info"><strong>Született:</strong> 1971</p>
+            <p class="info"><strong>Foglalkozás:</strong> vállalkozó</p>
+            <p class="info"><strong>Híres:</strong> Tesla, SpaceX</p>
+            <p class="description">
+                Elon Musk technológiai vállalkozó, aki az elektromos autók és az űrutazás fejlődésében játszik nagy szerepet.
+                Célja az emberiség jövőjének fejlesztése.
+            </p>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://romkat.ro/esemenynaptar/kalkuttai-boldog-terez-szuz/">
+        <div class="card-content">
+            <h2>Teréz anya</h2>
+            <p class="info"><strong>Született:</strong> 1910</p>
+            <p class="info"><strong>Foglalkozás:</strong> apáca, humanitárius</p>
+            <p class="info"><strong>Híres:</strong> jótékonyság</p>
+            <p class="description">
+                Teréz anya egész életét a szegények és betegek segítésének szentelte.
+                Nobel-békedíjat kapott munkájáért.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Híres emberek</p>
+</footer>
+
+</body>
+</html>
